@@ -66,7 +66,7 @@ blocking = "1.6"
 num_cpus = "1.17"
 
 # Custom allocator for performance
-mimalloc = { version = "0.1", default-features = false, optional = true }
+mimalloc = { version = "3.0", default-features = false, optional = true }
 
 # Unix-only dependencies:
 # - signal-hook: SIGTSTP/SIGCONT have no Windows equivalent
