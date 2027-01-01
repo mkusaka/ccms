@@ -2,16 +2,14 @@ name: CodSpeed Performance Monitoring
 on:
   push:
     branches: [main, codespeed]
-    paths:
+    paths: &benchmark-paths
       - '**.rs'
       - 'Cargo.toml'
       - 'Cargo.lock'
+      - '.github/workflows/codspeed.yml'
   pull_request:
     branches: [main]
-    paths:
-      - '**.rs'
-      - 'Cargo.toml'
-      - 'Cargo.lock'
+    paths: *benchmark-paths
 env:
   CARGO_TERM_COLOR: always
   RUST_BACKTRACE: 1
@@ -53,7 +51,6 @@ jobs:
         with:
           mode: simulation
           run: cargo codspeed run
-          token: ${{ secrets.CODSPEED_TOKEN }}
     permissions: {}
     timeout-minutes: 60
     environment: codspeed
