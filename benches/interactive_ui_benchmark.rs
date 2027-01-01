@@ -8,8 +8,9 @@ use ccms::interactive_ratatui::ui::{
 };
 use ccms::schemas::{BaseMessage, UserContent, UserMessageContent};
 use ccms::{QueryCondition, SearchResult, SessionMessage};
-use codspeed_criterion_compat::{BatchSize, Criterion, black_box, criterion_group, criterion_main};
+use criterion::{BatchSize, Criterion, criterion_group, criterion_main};
 use ratatui::{Terminal, backend::TestBackend, layout::Rect};
+use std::hint::black_box;
 
 fn create_test_search_results(count: usize) -> Vec<SearchResult> {
     (0..count)
