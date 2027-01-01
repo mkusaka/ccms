@@ -1,6 +1,6 @@
 use ccms::search::file_discovery::discover_claude_files;
 use ccms::utils::path_encoding::encode_project_path;
-use codspeed_criterion_compat::{Criterion, criterion_group, criterion_main};
+use criterion::{Criterion, criterion_group, criterion_main};
 use std::path::Path;
 
 fn benchmark_glob_pattern_approach(c: &mut Criterion) {

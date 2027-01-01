@@ -1,7 +1,7 @@
 use ccms::{SearchEngineTrait, SearchOptions, SmolEngine, parse_query};
-use codspeed_criterion_compat::{BenchmarkId, black_box};
-use codspeed_criterion_compat::{Criterion, criterion_group, criterion_main};
+use criterion::{BenchmarkId, Criterion, criterion_group, criterion_main};
 use std::fs::File;
+use std::hint::black_box;
 use std::io::Write;
 use tempfile::tempdir;
 
