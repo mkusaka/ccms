@@ -1,6 +1,7 @@
 use ccms::discover_claude_files;
-use codspeed_criterion_compat::{Criterion, black_box, criterion_group, criterion_main};
+use criterion::{Criterion, criterion_group, criterion_main};
 use std::fs::{self, File};
+use std::hint::black_box;
 use std::io::Write;
 use tempfile::tempdir;
 

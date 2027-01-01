@@ -1,8 +1,7 @@
 use ccms::{QueryCondition, SearchResult, Statistics, format_statistics};
-use codspeed_criterion_compat::{
-    BenchmarkId, Criterion, black_box, criterion_group, criterion_main,
-};
+use criterion::{BenchmarkId, Criterion, criterion_group, criterion_main};
 use std::collections::HashSet;
+use std::hint::black_box;
 
 // Generate test search results for benchmarking
 fn generate_search_results(
